@@ -220,10 +220,6 @@ Please ensure your code follows the project's coding standards and includes appr
 
 This project is licensed under the ISC License - see the [LICENSE](LICENSE) file for details.
 
-## 👥 Authors
-
-- **tusharDevelops** - *Initial work* - [GitHub](https://github.com/tusharDevelops)
-
 ## 🙏 Acknowledgments
 
 - Thanks to the open-source community for the amazing tools and libraries used in this project.
